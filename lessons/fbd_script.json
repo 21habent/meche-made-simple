@@ -1,0 +1,14 @@
+[
+ {"id":"hook1","text":"Nearly every statics problem starts with one drawing: the free-body diagram.","gap":0.5},
+ {"id":"setup1","text":"Here's a ten kilogram crate on a rough floor.","gap":0.2},
+ {"id":"setup2","text":"A rope pulls it with fifty newtons, thirty degrees above horizontal, and the crate stays still.","gap":0.5},
+ {"id":"iso","text":"Step one: isolate the object. Take away the floor and the rope, and keep only the crate.","gap":0.5},
+ {"id":"weight","text":"Step two: add the weight. Gravity pulls straight down with about ninety-eight newtons.","gap":0.5},
+ {"id":"contact","text":"Step three: replace everything you removed with the force it applied.","gap":0.25},
+ {"id":"tension","text":"The rope becomes tension, pulling away from the crate.","gap":0.25},
+ {"id":"normal","text":"The floor becomes two forces. A normal force, pushing up.","gap":0.15},
+ {"id":"friction","text":"And friction, pointing left, because it resists the pull.","gap":0.5},
+ {"id":"mistake1","text":"Now, a common mistake: the normal force does not equal the weight here.","gap":0.2},
+ {"id":"mistake2","text":"The rope lifts with twenty-five newtons, so the floor only supplies about seventy-three.","gap":0.5},
+ {"id":"recap","text":"So remember: isolate the object, add its weight, and replace every contact with a force.","gap":1.0}
+]

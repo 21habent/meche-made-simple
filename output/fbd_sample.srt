@@ -1,0 +1,48 @@
+1
+00:00:00,300 --> 00:00:05,484
+Nearly every statics problem starts with one drawing: the free-body diagram.
+
+2
+00:00:05,984 --> 00:00:08,821
+Here's a ten kilogram crate on a rough floor.
+
+3
+00:00:09,021 --> 00:00:15,272
+A rope pulls it with fifty newtons, thirty degrees above horizontal, and the crate stays still.
+
+4
+00:00:15,772 --> 00:00:21,404
+Step one: isolate the object. Take away the floor and the rope, and keep only the crate.
+
+5
+00:00:21,904 --> 00:00:27,259
+Step two: add the weight. Gravity pulls straight down with about ninety-eight newtons.
+
+6
+00:00:27,759 --> 00:00:31,791
+Step three: replace everything you removed with the force it applied.
+
+7
+00:00:32,041 --> 00:00:35,241
+The rope becomes tension, pulling away from the crate.
+
+8
+00:00:35,491 --> 00:00:39,373
+The floor becomes two forces. A normal force, pushing up.
+
+9
+00:00:39,523 --> 00:00:42,787
+And friction, pointing left, because it resists the pull.
+
+10
+00:00:43,287 --> 00:00:47,810
+Now, a common mistake: the normal force does not equal the weight here.
+
+11
+00:00:48,010 --> 00:00:53,685
+The rope lifts with twenty-five newtons, so the floor only supplies about seventy-three.
+
+12
+00:00:54,185 --> 00:01:00,179
+So remember: isolate the object, add its weight, and replace every contact with a force.
+
