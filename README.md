@@ -1,11 +1,14 @@
-# Statics video channel
+# MechE Made Simple: video maker
 
 Makes narrated mechanical engineering lessons with Kokoro (voice) and ffmpeg (video).
 
 1. `bash setup.sh` - run once, installs tools and downloads the voice (about 350 MB)
-2. `bash make.sh` - makes the video in `output/`
+2. `python3 engine/voice.py truss` - turns the script into speech and captions
+3. `python3 lessons/truss/animate.py` - draws the lesson and makes `output/truss.mp4`
+4. `python3 lessons/truss/thumbnail.py` - makes the thumbnail
 
-- `lessons/` - the words the narrator says
-- `1_voice.py` - script to speech, plus captions
-- `2_animate.py` - draws the pictures
-- `3_combine.sh` - joins voice and pictures
+- `engine/` - tools shared by every lesson
+- `lessons/<name>/script.json` - the words the narrator says
+- `output/<name>_youtube.txt` - title, description and tags to paste into YouTube
+
+The first sample (free-body diagrams) uses `make.sh` and the numbered files.

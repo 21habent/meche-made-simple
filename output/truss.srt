@@ -1,0 +1,436 @@
+1
+00:00:00,300 --> 00:00:04,150
+There are twenty-four kilonewtons pressing down on this truss,
+
+2
+00:00:04,150 --> 00:00:08,620
+and one of its five bars is carrying none of it. Can you spot which one?
+
+3
+00:00:09,320 --> 00:00:12,229
+By the end of this video you'll see it in seconds,
+
+4
+00:00:12,229 --> 00:00:16,360
+and you'll have a three-step recipe for solving simple trusses by hand.
+
+5
+00:00:16,660 --> 00:00:20,500
+We'll do two full examples together, and then there's one for you.
+
+6
+00:00:21,300 --> 00:00:25,418
+A truss is a frame made of straight bars, joined at their ends.
+
+7
+00:00:25,418 --> 00:00:28,489
+You'll find them in bridges, roofs, and cranes.
+
+8
+00:00:28,989 --> 00:00:33,959
+To analyze one, we make two assumptions. The joints act like smooth pins,
+
+9
+00:00:33,959 --> 00:00:36,477
+and the loads only act at the joints.
+
+10
+00:00:36,977 --> 00:00:39,301
+That gives us something really useful.
+
+11
+00:00:39,301 --> 00:00:42,908
+Each bar can only be pulled or pushed along its own length.
+
+12
+00:00:43,308 --> 00:00:47,483
+If a bar is being pulled, it's in tension. If it's being squashed,
+
+13
+00:00:47,483 --> 00:00:48,748
+it's in compression.
+
+14
+00:00:49,348 --> 00:00:54,024
+Now, here's the part that trips people up. We draw the forces on the joint,
+
+15
+00:00:54,024 --> 00:00:54,959
+not on the bar.
+
+16
+00:00:55,259 --> 00:00:57,573
+A bar in tension pulls on the joint,
+
+17
+00:00:57,573 --> 00:01:00,144
+so its arrow points away from the joint.
+
+18
+00:01:00,444 --> 00:01:03,068
+A bar in compression pushes on the joint,
+
+19
+00:01:03,068 --> 00:01:05,308
+so its arrow points into the joint.
+
+20
+00:01:06,108 --> 00:01:07,473
+Here's the recipe.
+
+21
+00:01:07,773 --> 00:01:10,276
+Step one. Find the support reactions,
+
+22
+00:01:10,276 --> 00:01:12,915
+treating the whole truss as one object.
+
+23
+00:01:13,315 --> 00:01:17,575
+Step two. Go to a joint with no more than two unknown bars.
+
+24
+00:01:17,575 --> 00:01:22,701
+You only get two equations at each joint, so two unknowns is the limit.
+
+25
+00:01:23,101 --> 00:01:27,623
+Step three. Assume every unknown bar is in tension, and solve.
+
+26
+00:01:27,623 --> 00:01:31,342
+Positive means tension. Negative means compression.
+
+27
+00:01:31,342 --> 00:01:33,384
+Then move to the next joint.
+
+28
+00:01:34,184 --> 00:01:38,684
+Let's use it. This truss is eight meters wide and three meters tall,
+
+29
+00:01:38,684 --> 00:01:42,589
+with twenty-four kilonewtons pushing down on the top joint.
+
+30
+00:01:43,089 --> 00:01:47,050
+Step one, the reactions. The load is right in the middle,
+
+31
+00:01:47,050 --> 00:01:51,566
+so each support takes half. That's twelve kilonewtons at joint A,
+
+32
+00:01:51,566 --> 00:01:53,095
+and twelve at joint C.
+
+33
+00:01:53,595 --> 00:01:58,757
+Step two. Joint A has only two bars, AB and AD, so we start there.
+
+34
+00:01:59,157 --> 00:02:04,266
+Draw the free-body diagram of the joint. The support pushes up with twelve,
+
+35
+00:02:04,266 --> 00:02:06,581
+and we assume both bars pull away.
+
+36
+00:02:07,081 --> 00:02:12,457
+Bar AD is sloped. It goes four across and three up, so its length is five.
+
+37
+00:02:12,457 --> 00:02:16,017
+That means three fifths of its force is vertical,
+
+38
+00:02:16,017 --> 00:02:18,196
+and four fifths is horizontal.
+
+39
+00:02:18,696 --> 00:02:23,799
+Now add up the vertical forces. Twelve, plus three fifths of AD,
+
+40
+00:02:23,799 --> 00:02:26,589
+equals zero. So AD is minus twenty.
+
+41
+00:02:27,089 --> 00:02:32,313
+The minus sign means we guessed the wrong direction. The bar isn't pulling,
+
+42
+00:02:32,313 --> 00:02:36,561
+it's pushing. So AD is in compression, at twenty kilonewtons.
+
+43
+00:02:37,061 --> 00:02:42,633
+Next, the horizontal forces. AB, plus four fifths of AD, equals zero.
+
+44
+00:02:42,633 --> 00:02:45,701
+So AB is plus sixteen. That's tension.
+
+45
+00:02:46,101 --> 00:02:50,068
+Notice that we kept the minus sign when we put AD back in.
+
+46
+00:02:50,068 --> 00:02:52,736
+Dropping it is a really common mistake.
+
+47
+00:02:53,236 --> 00:02:57,109
+The truss is symmetrical, so the right side matches.
+
+48
+00:02:57,109 --> 00:03:01,428
+CD is twenty in compression, and BC is sixteen in tension.
+
+49
+00:03:01,928 --> 00:03:07,219
+That leaves the middle bar. Look at joint B. AB pulls left with sixteen,
+
+50
+00:03:07,219 --> 00:03:10,525
+and BC pulls right with sixteen. They cancel.
+
+51
+00:03:10,925 --> 00:03:14,997
+The only vertical force on this joint would come from BD.
+
+52
+00:03:14,997 --> 00:03:18,712
+There's nothing to balance it, so BD has to be zero.
+
+53
+00:03:19,112 --> 00:03:20,776
+That's our mystery bar.
+
+54
+00:03:21,576 --> 00:03:23,477
+It's called a zero-force member,
+
+55
+00:03:23,477 --> 00:03:26,269
+and there are two quick rules for spotting one.
+
+56
+00:03:26,669 --> 00:03:30,133
+Rule one. If three bars meet at an unloaded joint,
+
+57
+00:03:30,133 --> 00:03:33,667
+and two of them are in line, the third bar is zero.
+
+58
+00:03:34,167 --> 00:03:37,796
+Rule two. If only two bars meet at an unloaded joint,
+
+59
+00:03:37,796 --> 00:03:41,015
+and they're not in line, both of them are zero.
+
+60
+00:03:41,515 --> 00:03:45,840
+Unloaded means no outside force, and no support, at that joint.
+
+61
+00:03:45,840 --> 00:03:47,488
+Always check that first.
+
+62
+00:03:47,988 --> 00:03:51,985
+So why build a bar that carries nothing? Because loads move.
+
+63
+00:03:51,985 --> 00:03:55,249
+Hang the same load from the bottom joint instead,
+
+64
+00:03:55,249 --> 00:03:57,780
+and that middle bar carries all of it.
+
+65
+00:03:58,580 --> 00:04:02,018
+Now a harder one. Nine bars, twelve meters long,
+
+66
+00:04:02,018 --> 00:04:05,385
+with eighteen kilonewtons hanging from joint B.
+
+67
+00:04:05,885 --> 00:04:09,427
+Step one. The load isn't in the middle this time,
+
+68
+00:04:09,427 --> 00:04:13,112
+so take moments about joint A. Eighteen times four,
+
+69
+00:04:13,112 --> 00:04:15,931
+equals the reaction at D, times twelve.
+
+70
+00:04:15,931 --> 00:04:18,749
+So the support at D pushes up with six.
+
+71
+00:04:19,149 --> 00:04:23,373
+The two supports must add up to eighteen, so joint A gets twelve.
+
+72
+00:04:23,873 --> 00:04:27,537
+That makes joint A exactly the same as last time.
+
+73
+00:04:27,537 --> 00:04:31,873
+AE is twenty in compression, and AB is sixteen in tension.
+
+74
+00:04:32,373 --> 00:04:37,607
+Where next? Joint E still has three unknowns, so we can't solve it yet.
+
+75
+00:04:37,607 --> 00:04:39,819
+Joint B has only two. Go to B.
+
+76
+00:04:40,219 --> 00:04:45,612
+Eighteen pulls down, and only BE can hold it up. So BE is eighteen,
+
+77
+00:04:45,612 --> 00:04:51,568
+in tension. And sideways, BC has to match AB, so it's sixteen, in tension.
+
+78
+00:04:52,068 --> 00:04:57,231
+Now joint E is down to two unknowns. EF, and the diagonal, CE.
+
+79
+00:04:57,631 --> 00:05:01,485
+AE is in compression, so it pushes up into the joint.
+
+80
+00:05:01,485 --> 00:05:05,631
+The vertical part is twelve. BE pulls down with eighteen.
+
+81
+00:05:06,031 --> 00:05:11,218
+So, twelve, minus eighteen, minus three fifths of CE, equals zero.
+
+82
+00:05:11,218 --> 00:05:13,497
+CE is minus ten. Compression.
+
+83
+00:05:13,997 --> 00:05:19,929
+Sideways, AE pushes right with sixteen. Add EF, and add four fifths of CE,
+
+84
+00:05:19,929 --> 00:05:24,899
+which is minus eight. So EF is minus eight. Compression again.
+
+85
+00:05:25,399 --> 00:05:30,781
+Now jump to the other end. At joint D, the support pushes up with six.
+
+86
+00:05:30,781 --> 00:05:34,779
+It's the same triangle, so DF is ten in compression,
+
+87
+00:05:34,779 --> 00:05:36,855
+and CD is eight in tension.
+
+88
+00:05:37,355 --> 00:05:44,007
+One bar left, CF. At joint F, bar DF pushes up with a vertical part of six,
+
+89
+00:05:44,007 --> 00:05:47,467
+so CF must pull down with six. Tension.
+
+90
+00:05:47,867 --> 00:05:49,787
+Nine bars, all solved.
+
+91
+00:05:50,287 --> 00:05:54,703
+But don't stop there. We never used joint C, so it gives us a free check.
+
+92
+00:05:55,103 --> 00:05:59,579
+Sideways, sixteen pulls left. On the right, there's eight from CD,
+
+93
+00:05:59,579 --> 00:06:02,292
+and eight from the push of CE. Balanced.
+
+94
+00:06:02,692 --> 00:06:07,576
+Vertically, CF pulls up with six, and CE pushes down with six. Balanced.
+
+95
+00:06:07,576 --> 00:06:12,121
+If this check ever fails, there's a slip somewhere in your working.
+
+96
+00:06:12,921 --> 00:06:17,546
+Your turn. It's the same truss, and the same eighteen kilonewtons,
+
+97
+00:06:17,546 --> 00:06:20,068
+but now the load hangs from joint C.
+
+98
+00:06:20,468 --> 00:06:24,327
+One bar becomes a zero-force member. Which one is it?
+
+99
+00:06:24,327 --> 00:06:28,404
+And what's the force in EF? Pause the video, and try it.
+
+100
+00:06:34,404 --> 00:06:39,338
+Ready? BE is zero, by rule one. And EF is sixteen, in compression.
+
+101
+00:06:39,338 --> 00:06:43,001
+The answers for every bar are in the description.
+
+102
+00:06:43,801 --> 00:06:47,538
+So, here's the recipe one more time. Reactions first.
+
+103
+00:06:47,538 --> 00:06:51,204
+Then find a joint with two unknowns. Assume tension,
+
+104
+00:06:51,204 --> 00:06:53,743
+and let the sign tell you the truth.
+
+105
+00:06:54,343 --> 00:06:58,741
+Next time, we'll find the force in a bar right in the middle of a truss,
+
+106
+00:06:58,741 --> 00:07:02,833
+without solving all the others. It's called the method of sections.
+
+107
+00:07:03,333 --> 00:07:04,895
+If this helped, subscribe,
+
+108
+00:07:04,895 --> 00:07:08,740
+and tell me in the comments which statics topic you're stuck on.
+
+109
+00:07:08,740 --> 00:07:10,181
+See you in the next one.
+
