@@ -1,0 +1,48 @@
+1
+00:00:00,300 --> 00:00:03,251
+One of these five bars is carrying zero load.
+
+2
+00:00:03,251 --> 00:00:05,612
+You've got three seconds to find it.
+
+3
+00:00:08,612 --> 00:00:10,041
+It's the one in the middle.
+
+4
+00:00:10,291 --> 00:00:14,138
+Here's why. Look at the bottom joint. One bar pulls left,
+
+5
+00:00:14,138 --> 00:00:16,905
+one bar pulls right, and they cancel out.
+
+6
+00:00:17,155 --> 00:00:21,012
+The middle bar is the only one that could pull up or down.
+
+7
+00:00:21,012 --> 00:00:24,536
+With nothing to balance it, its force has to be zero.
+
+8
+00:00:24,886 --> 00:00:29,359
+So here's the trick. Three bars at a joint, two in a straight line,
+
+9
+00:00:29,359 --> 00:00:32,630
+and no load on that joint? The third bar is zero.
+
+10
+00:00:32,980 --> 00:00:35,523
+But hang the load from that bottom joint,
+
+11
+00:00:35,523 --> 00:00:37,695
+and the same bar carries all of it.
+
+12
+00:00:38,045 --> 00:00:41,991
+Want to solve the whole truss? The full lesson is linked below.
+

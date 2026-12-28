@@ -7,6 +7,8 @@ Makes narrated mechanical engineering lessons with Kokoro (voice) and ffmpeg (vi
 3. `python3 lessons/truss/animate.py` - draws the lesson and makes `output/truss.mp4`
 4. `python3 lessons/truss/thumbnail.py` - makes the thumbnail
 
+Short: `python3 engine/voice.py truss_short`, then `python3 lessons/truss_short/animate.py` (after step 2)
+
 - `engine/` - tools shared by every lesson
 - `lessons/<name>/script.json` - the words the narrator says
 - `output/<name>_youtube.txt` - title, description and tags to paste into YouTube

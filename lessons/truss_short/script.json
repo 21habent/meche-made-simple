@@ -1,0 +1,9 @@
+[
+["s1","One of these five bars is carrying zero load. You've got three seconds to find it.",3.0],
+["s2","It's the one in the middle.",0.25],
+["s3","Here's why. Look at the bottom joint. One bar pulls left, one bar pulls right, and they cancel out.",0.25],
+["s4","The middle bar is the only one that could pull up or down. With nothing to balance it, its force has to be zero.",0.35],
+["s5","So here's the trick. Three bars at a joint, two in a straight line, and no load on that joint? The third bar is zero.",0.35],
+["s6","But hang the load from that bottom joint, and the same bar carries all of it.",0.35],
+["s7","Want to solve the whole truss? The full lesson is linked below.",0.7]
+]

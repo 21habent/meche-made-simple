@@ -1,0 +1,16 @@
+TITLE
+Which Bar Carries ZERO Load? (3-Second Truss Test)
+
+DESCRIPTION
+Can you spot the zero-force member? Here's the 3-bar trick that finds it in seconds.
+Full lesson: How to Solve a Truss in 3 Steps (Method of Joints)
+[paste the link to the full lesson here]
+
+#Shorts #statics #engineering
+
+SETTINGS
+Audience: No, it's not made for kids
+Related video: choose the full truss lesson
+
+PINNED COMMENT
+Did you get it before the timer ran out? Be honest.
