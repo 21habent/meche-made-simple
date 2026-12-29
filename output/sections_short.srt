@@ -1,0 +1,48 @@
+1
+00:00:00,300 --> 00:00:04,121
+Twenty-one bars. Is the yellow one being pulled, or pushed?
+
+2
+00:00:04,121 --> 00:00:05,740
+You've got three seconds.
+
+3
+00:00:08,740 --> 00:00:11,263
+It's pushed, with forty-eight kilonewtons.
+
+4
+00:00:11,263 --> 00:00:13,305
+And you can prove it with one cut.
+
+5
+00:00:13,605 --> 00:00:16,620
+Slice the truss here, and keep the right side.
+
+6
+00:00:16,620 --> 00:00:19,963
+The only outside force on it is twelve, pushing up.
+
+7
+00:00:20,263 --> 00:00:23,441
+The other two cut bars both point through this joint.
+
+8
+00:00:23,441 --> 00:00:25,660
+So they can't turn anything about it.
+
+9
+00:00:25,960 --> 00:00:31,011
+That leaves two forces. Twelve, at twelve meters, has to balance our bar,
+
+10
+00:00:31,011 --> 00:00:35,923
+at three meters. Twelve times twelve, divided by three, is forty-eight.
+
+11
+00:00:36,323 --> 00:00:39,884
+That's the method of sections. Want the full three steps?
+
+12
+00:00:39,884 --> 00:00:41,571
+The lesson is linked below.
+

@@ -1,0 +1,368 @@
+1
+00:00:00,300 --> 00:00:04,823
+This truss has twenty-one bars, and we only need the force in one of them.
+
+2
+00:00:05,223 --> 00:00:09,788
+Going joint by joint, you'd work through five joints before you reached it.
+
+3
+00:00:09,788 --> 00:00:11,857
+We're going to do it with one cut.
+
+4
+00:00:12,257 --> 00:00:15,937
+It's called the method of sections. You'll get three steps,
+
+5
+00:00:15,937 --> 00:00:18,743
+two worked examples, and one to try yourself.
+
+6
+00:00:19,443 --> 00:00:23,789
+Start with a single bar that's being pulled. There's a force inside it,
+
+7
+00:00:23,789 --> 00:00:25,075
+but you can't see it.
+
+8
+00:00:25,475 --> 00:00:28,924
+Cut the bar, and that hidden force shows up at the cut.
+
+9
+00:00:28,924 --> 00:00:32,813
+The half you keep needs exactly that pull to stay where it is.
+
+10
+00:00:33,313 --> 00:00:37,333
+A truss works the same way. If the whole truss is sitting still,
+
+11
+00:00:37,333 --> 00:00:40,097
+then every piece of it is sitting still too.
+
+12
+00:00:40,497 --> 00:00:45,148
+So we can slice it in two, ignore one half, and balance the half we kept.
+
+13
+00:00:45,848 --> 00:00:47,533
+Here are the three steps.
+
+14
+00:00:47,833 --> 00:00:50,336
+Step one. Find the support reactions,
+
+15
+00:00:50,336 --> 00:00:52,975
+treating the whole truss as one object.
+
+16
+00:00:53,375 --> 00:00:58,526
+Step two. Cut right through the bar you want. You only get three equations,
+
+17
+00:00:58,526 --> 00:01:01,204
+so cut no more than three unknown bars.
+
+18
+00:01:01,604 --> 00:01:06,674
+Step three. Keep one side, draw every cut bar as a pull, and balance it.
+
+19
+00:01:06,674 --> 00:01:10,265
+Positive means tension. Negative means compression.
+
+20
+00:01:10,965 --> 00:01:12,904
+Let's try it on a small one.
+
+21
+00:01:12,904 --> 00:01:16,781
+This truss is sixteen meters long and three meters tall,
+
+22
+00:01:16,781 --> 00:01:21,973
+with eighteen kilonewtons hanging from the middle. We want the top bar, FG.
+
+23
+00:01:22,473 --> 00:01:26,775
+Step one. The load is in the middle, so each support takes half.
+
+24
+00:01:26,775 --> 00:01:28,724
+That's nine kilonewtons each.
+
+25
+00:01:29,224 --> 00:01:34,388
+Step two. Cut straight through FG. The same cut goes through CF, and BC.
+
+26
+00:01:34,388 --> 00:01:36,755
+That's three bars, so we're fine.
+
+27
+00:01:37,255 --> 00:01:41,370
+Step three. Keep the left side. Each cut bar becomes an arrow,
+
+28
+00:01:41,370 --> 00:01:43,228
+pulling away from the piece.
+
+29
+00:01:43,728 --> 00:01:47,739
+Now, here's the trick. If a force points straight through a pivot,
+
+30
+00:01:47,739 --> 00:01:50,171
+it can't turn anything about that pivot.
+
+31
+00:01:50,571 --> 00:01:56,000
+BC and CF both point through joint C. So balance the turning about C,
+
+32
+00:01:56,000 --> 00:01:57,888
+and those two disappear.
+
+33
+00:01:58,388 --> 00:02:03,230
+Turning is force times distance. The support pushes up with nine,
+
+34
+00:02:03,230 --> 00:02:07,775
+eight meters away from C. And FG passes three meters above C.
+
+35
+00:02:08,275 --> 00:02:12,590
+So, nine times eight, plus FG times three, equals zero.
+
+36
+00:02:12,590 --> 00:02:17,768
+That makes FG minus twenty-four. The minus sign means compression.
+
+37
+00:02:18,268 --> 00:02:21,169
+One cut, one equation, and we have our bar.
+
+38
+00:02:21,769 --> 00:02:26,688
+The other two are quick. For BC, balance the turning about F,
+
+39
+00:02:26,688 --> 00:02:31,204
+because FG and CF both pass through it. Nine times four,
+
+40
+00:02:31,204 --> 00:02:35,316
+equals BC times three. So BC is twelve, in tension.
+
+41
+00:02:35,816 --> 00:02:40,605
+CF is the only cut bar with a slope, so just balance up and down.
+
+42
+00:02:40,605 --> 00:02:43,184
+It goes four across and three down,
+
+43
+00:02:43,184 --> 00:02:46,205
+so three fifths of its force is vertical.
+
+44
+00:02:46,605 --> 00:02:52,579
+Nine, minus three fifths of CF, equals zero. So CF is fifteen, in tension.
+
+45
+00:02:53,079 --> 00:02:58,065
+And here's a free check. Sideways, we get minus twenty-four, plus twelve,
+
+46
+00:02:58,065 --> 00:03:00,865
+plus twelve. That's zero, so it balances.
+
+47
+00:03:01,665 --> 00:03:03,656
+Two slips to watch for. First,
+
+48
+00:03:03,656 --> 00:03:06,907
+count every load that sits on the piece you kept,
+
+49
+00:03:06,907 --> 00:03:09,495
+and nothing from the piece you removed.
+
+50
+00:03:09,995 --> 00:03:13,147
+Second, the pivot doesn't have to be on your piece.
+
+51
+00:03:13,147 --> 00:03:17,227
+Joint C was on the part we removed, and it still worked perfectly.
+
+52
+00:03:18,027 --> 00:03:22,821
+Now, back to the truss from the start. It's twenty-four meters long,
+
+53
+00:03:22,821 --> 00:03:27,968
+with twenty-four kilonewtons at B, and twenty-four more at C. We want JK.
+
+54
+00:03:28,468 --> 00:03:32,672
+Step one. Take moments about A. Twenty-four times four,
+
+55
+00:03:32,672 --> 00:03:38,329
+plus twenty-four times eight, equals the reaction at G, times twenty-four.
+
+56
+00:03:38,329 --> 00:03:40,393
+So G pushes up with twelve.
+
+57
+00:03:40,893 --> 00:03:43,987
+Step two. Cut through JK, DK, and DE.
+
+58
+00:03:44,487 --> 00:03:47,021
+Step three. Which side should we keep?
+
+59
+00:03:47,021 --> 00:03:49,822
+The left side has two loads and a support.
+
+60
+00:03:49,822 --> 00:03:53,489
+The right side has just one support. So keep the right.
+
+61
+00:03:53,989 --> 00:03:58,131
+Now pick the pivot. DK and DE both point through joint D.
+
+62
+00:03:58,131 --> 00:04:01,691
+So balance the turning about D, and they're gone.
+
+63
+00:04:02,191 --> 00:04:07,898
+G is twelve meters from D. So twelve times twelve, plus JK times three,
+
+64
+00:04:07,898 --> 00:04:13,444
+equals zero. JK is minus forty-eight. That's forty-eight kilonewtons,
+
+65
+00:04:13,444 --> 00:04:14,649
+in compression.
+
+66
+00:04:15,149 --> 00:04:16,643
+That's the bar we wanted,
+
+67
+00:04:16,643 --> 00:04:19,629
+and there are eighteen bars we never had to touch.
+
+68
+00:04:20,229 --> 00:04:24,818
+Let's grab the last two. Turning about K, twelve times eight,
+
+69
+00:04:24,818 --> 00:04:28,955
+equals DE times three. So DE is thirty-two, in tension.
+
+70
+00:04:29,455 --> 00:04:34,441
+Then up and down. Twelve, minus three fifths of DK, equals zero.
+
+71
+00:04:34,441 --> 00:04:36,623
+So DK is twenty, in tension.
+
+72
+00:04:37,123 --> 00:04:41,148
+Check it sideways. JK pushes right with forty-eight.
+
+73
+00:04:41,148 --> 00:04:46,723
+DE pulls left with thirty-two, and DK pulls left with sixteen. Balanced.
+
+74
+00:04:47,423 --> 00:04:51,686
+So when should you use this? If you want one or two bars, cut.
+
+75
+00:04:51,686 --> 00:04:54,505
+If you need every bar, go joint by joint.
+
+76
+00:04:55,305 --> 00:04:58,964
+Your turn. It's the same truss with the same loads,
+
+77
+00:04:58,964 --> 00:05:02,623
+but now find the force in HI, up near the left end.
+
+78
+00:05:03,023 --> 00:05:06,078
+Here's a hint. Cut through HI, CH, and BC,
+
+79
+00:05:06,078 --> 00:05:10,734
+then look for the point where two of them meet. Pause the video,
+
+80
+00:05:10,734 --> 00:05:11,535
+and try it.
+
+81
+00:05:17,535 --> 00:05:22,035
+Ready? Keep the left side, and balance the turning about C.
+
+82
+00:05:22,035 --> 00:05:27,679
+Thirty-six times eight, minus twenty-four times four, plus HI times three,
+
+83
+00:05:27,679 --> 00:05:31,188
+equals zero. HI is sixty-four, in compression.
+
+84
+00:05:31,688 --> 00:05:34,955
+If you got ninety-six, you left out the load at B.
+
+85
+00:05:34,955 --> 00:05:37,896
+The other two answers are in the description.
+
+86
+00:05:38,696 --> 00:05:43,193
+So, one more time. Reactions first. Cut through the bar you want.
+
+87
+00:05:43,193 --> 00:05:48,381
+Then balance one side, using the pivot that makes the other bars disappear.
+
+88
+00:05:48,981 --> 00:05:51,921
+Next time, we'll hunt for zero-force members,
+
+89
+00:05:51,921 --> 00:05:55,253
+the bars you can cross out before you do any maths.
+
+90
+00:05:55,753 --> 00:05:57,315
+If this helped, subscribe,
+
+91
+00:05:57,315 --> 00:06:01,160
+and tell me in the comments which statics topic you're stuck on.
+
+92
+00:06:01,160 --> 00:06:02,601
+See you in the next one.
+

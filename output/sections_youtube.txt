@@ -1,0 +1,41 @@
+TITLE
+Method of Sections in 3 Steps (Find Any Truss Force Fast)
+
+DESCRIPTION
+Learn the method of sections for trusses in 3 simple steps. Find the force in one bar with one cut, without solving every joint. We work through a 13-bar truss and a 21-bar truss, then there's a practice problem for you.
+
+New to trusses? Start with the method of joints: https://youtu.be/cdv36EkQ9sg
+
+CHAPTERS
+0:00 21 bars, and we need one
+0:19 Why cutting a truss works
+0:45 The 3 steps
+1:11 Example 1: 13-bar truss
+3:01 Two slips to watch for
+3:18 Example 2: 21-bar truss
+4:47 When to use it, and a practice problem
+5:38 Recap
+
+PRACTICE PROBLEM ANSWERS (24 kN at B and 24 kN at C)
+Reactions: A = 36 kN up, G = 12 kN up
+HI = 64 kN compression
+BC = 48 kN tension
+CH = 20 kN tension
+
+Which statics topic are you stuck on? Tell me in the comments.
+
+#statics #engineering #mechanicalengineering
+
+TAGS
+method of sections, truss, statics, truss analysis, method of sections truss, engineering mechanics, engineering statics, how to solve a truss, tension and compression, mechanical engineering, civil engineering
+
+SETTINGS
+Visibility: Private first, then Public once the checks pass
+Audience: No, it's not made for kids
+Category: Education
+Language: English
+Captions: upload sections.srt
+Playlist: Statics
+
+PINNED COMMENT
+Did you get HI = 64 kN in compression? If you got 96, check which loads are sitting on your piece.

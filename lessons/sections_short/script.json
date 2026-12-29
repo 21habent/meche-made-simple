@@ -1,0 +1,8 @@
+[
+["s1","Twenty-one bars. Is the yellow one being pulled, or pushed? You've got three seconds.",3.0],
+["s2","It's pushed, with forty-eight kilonewtons. And you can prove it with one cut.",0.3],
+["s3","Slice the truss here, and keep the right side. The only outside force on it is twelve, pushing up.",0.3],
+["s4","The other two cut bars both point through this joint. So they can't turn anything about it.",0.3],
+["s5","That leaves two forces. Twelve, at twelve meters, has to balance our bar, at three meters. Twelve times twelve, divided by three, is forty-eight.",0.4],
+["s6","That's the method of sections. Want the full three steps? The lesson is linked below.",0.7]
+]
