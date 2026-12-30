@@ -11,6 +11,8 @@ Short: `python3 engine/voice.py truss_short`, then `python3 lessons/truss_short/
 
 Lesson 2 (method of sections): the same steps with `sections` and `sections_short`. `python3 lessons/sections/check.py` checks every answer.
 
+Lesson 3 (zero-force members): the same steps with `zero_force` and `zero_force_short`.
+
 - `engine/` - tools shared by every lesson
 - `lessons/<name>/script.json` - the words the narrator says
 - `output/<name>_youtube.txt` - title, description and tags to paste into YouTube

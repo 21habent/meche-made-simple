@@ -1,0 +1,41 @@
+TITLE
+Zero-Force Members: 2 Rules to Spot Them in Seconds
+
+DESCRIPTION
+Zero-force members are truss bars that carry nothing, and you can cross them out before you do any maths. Learn the 2 rules, the one check that stops you getting it wrong, and how one zero bar gives away the next. We work through a 21-bar roof truss and a 17-bar flat truss, then there's one for you to try.
+
+More on trusses:
+Method of joints: https://youtu.be/cdv36EkQ9sg
+Method of sections: https://youtu.be/IDMGfRC8C48
+
+CHAPTERS
+0:00 9 bars that carry nothing
+0:17 Why zero-force members happen
+0:49 The 2 rules and 1 check
+1:20 Example 1: roof truss
+2:17 Move the load
+2:34 Example 2: flat truss
+3:52 Why build them at all?
+4:10 Practice problem
+4:44 Recap
+
+PRACTICE PROBLEM ANSWER (24 kN at joint C)
+6 zero-force members: BH, CH, FL, EL, EK, DK
+
+Which statics topic are you stuck on? Tell me in the comments.
+
+#statics #engineering #mechanicalengineering
+
+TAGS
+zero force members, zero force member, truss, statics, truss analysis, zero force members truss, method of joints, engineering mechanics, engineering statics, how to solve a truss, mechanical engineering, civil engineering
+
+SETTINGS
+Visibility: Private first, then Public once the checks pass
+Audience: No, it's not made for kids
+Category: Education
+Language: English
+Captions: upload zero_force.srt
+Playlist: Statics
+
+PINNED COMMENT
+How many did you find in the practice problem? If you got more than 6, look at joint C again.

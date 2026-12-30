@@ -1,0 +1,44 @@
+1
+00:00:00,300 --> 00:00:04,375
+Is the yellow bar a zero-force member? You've got three seconds.
+
+2
+00:00:07,375 --> 00:00:09,871
+If you said yes, you fell for the trap.
+
+3
+00:00:10,171 --> 00:00:14,844
+Here's why it's tempting. Both diagonals are zero, so cross them out.
+
+4
+00:00:14,844 --> 00:00:18,570
+Now three bars meet at this joint, and two are in line.
+
+5
+00:00:18,570 --> 00:00:21,008
+The rule says the third one is zero.
+
+6
+00:00:21,308 --> 00:00:24,049
+But that rule only works on an empty joint,
+
+7
+00:00:24,049 --> 00:00:26,599
+and this one has a load hanging from it.
+
+8
+00:00:26,899 --> 00:00:30,303
+The yellow bar is the only thing that can hold it up.
+
+9
+00:00:30,303 --> 00:00:32,808
+So it carries all eighteen kilonewtons.
+
+10
+00:00:33,208 --> 00:00:37,641
+Always check the joint first. Both rules are in the full lesson,
+
+11
+00:00:37,641 --> 00:00:38,541
+linked below.
+

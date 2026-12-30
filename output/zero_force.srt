@@ -1,0 +1,296 @@
+1
+00:00:00,300 --> 00:00:02,509
+This roof truss has twenty-one bars,
+
+2
+00:00:02,509 --> 00:00:05,271
+and nine of them are carrying nothing at all.
+
+3
+00:00:05,671 --> 00:00:09,333
+You can find all nine without writing a single equation,
+
+4
+00:00:09,333 --> 00:00:12,668
+because each one you cross out gives away the next.
+
+5
+00:00:13,068 --> 00:00:17,057
+All you need is two rules, and one check that's easy to forget.
+
+6
+00:00:17,757 --> 00:00:21,663
+These are called zero-force members. To see why they happen,
+
+7
+00:00:21,663 --> 00:00:24,072
+picture a ring with ropes tied to it.
+
+8
+00:00:24,472 --> 00:00:28,504
+Two people pull along the same line. If they pull equally hard,
+
+9
+00:00:28,504 --> 00:00:29,720
+the ring stays put.
+
+10
+00:00:30,120 --> 00:00:34,667
+Now a third person pulls off to the side. Nobody is pulling back,
+
+11
+00:00:34,667 --> 00:00:38,304
+so the ring would move. The only way it stays still,
+
+12
+00:00:38,304 --> 00:00:40,403
+is if that third pull is zero.
+
+13
+00:00:40,903 --> 00:00:44,835
+A truss joint is that ring, and the bars are the ropes.
+
+14
+00:00:44,835 --> 00:00:48,839
+Bars can push as well as pull, but the idea is the same.
+
+15
+00:00:49,539 --> 00:00:52,349
+So, rule one. Three bars meet at a joint,
+
+16
+00:00:52,349 --> 00:00:56,600
+and two of them are in a straight line. The third bar is zero.
+
+17
+00:00:57,100 --> 00:01:01,442
+Rule two. Only two bars meet at a joint, and they're not in line.
+
+18
+00:01:01,442 --> 00:01:05,249
+Neither one has anything to balance it, so both are zero.
+
+19
+00:01:05,749 --> 00:01:10,242
+And here's the check. Both rules only work if the joint is empty.
+
+20
+00:01:10,242 --> 00:01:12,661
+That means no load, and no support.
+
+21
+00:01:13,161 --> 00:01:17,439
+One more thing. Once a bar is zero, treat it as if it isn't there.
+
+22
+00:01:17,439 --> 00:01:19,903
+That's what starts the chain reaction.
+
+23
+00:01:20,703 --> 00:01:24,509
+Back to the roof. There's just one load, right at the peak.
+
+24
+00:01:24,509 --> 00:01:25,993
+Let's start at joint B.
+
+25
+00:01:26,393 --> 00:01:32,051
+Three bars meet there. AB and BC are in line, and the joint is empty.
+
+26
+00:01:32,051 --> 00:01:33,199
+So BH is zero.
+
+27
+00:01:33,699 --> 00:01:40,646
+Now go up to H. It had four bars, but BH is gone. AH and HI are in line,
+
+28
+00:01:40,646 --> 00:01:41,997
+so CH is zero.
+
+29
+00:01:42,497 --> 00:01:48,876
+Down to C. CH is gone, and BC and CD are in line. So CI is zero.
+
+30
+00:01:49,376 --> 00:01:55,093
+Up to I, and it happens again. DI is zero. That's four bars, with no maths.
+
+31
+00:01:55,593 --> 00:02:01,503
+The right side is a mirror image, so that's four more. FL, EL, EK, and DK.
+
+32
+00:02:02,003 --> 00:02:06,141
+That leaves joint D. Both of its diagonals are gone,
+
+33
+00:02:06,141 --> 00:02:12,029
+and CD and DE are in line. So the tall bar in the middle, DJ, is zero too.
+
+34
+00:02:12,529 --> 00:02:16,305
+Nine bars, crossed out. All that's left is the outline.
+
+35
+00:02:17,105 --> 00:02:21,342
+Now watch what happens when the load moves. Take it off the peak,
+
+36
+00:02:21,342 --> 00:02:22,972
+and hang it from joint D.
+
+37
+00:02:23,472 --> 00:02:27,919
+Eight of the nine are still zero. But joint D isn't empty any more,
+
+38
+00:02:27,919 --> 00:02:31,636
+so rule one doesn't work there. The middle bar wakes up,
+
+39
+00:02:31,636 --> 00:02:33,627
+and it carries the whole load.
+
+40
+00:02:34,427 --> 00:02:38,434
+Here's a different shape. A flat truss, seventeen bars,
+
+41
+00:02:38,434 --> 00:02:43,899
+with twenty-four kilonewtons hanging from joint C. We want the force in AG.
+
+42
+00:02:44,399 --> 00:02:48,303
+You'd start at joint A. But three unknown bars meet there,
+
+43
+00:02:48,303 --> 00:02:52,207
+and a joint only gives you two equations. So you're stuck.
+
+44
+00:02:52,707 --> 00:02:57,845
+Cross out first. Look at the top corner, F. Two bars, not in line,
+
+45
+00:02:57,845 --> 00:03:03,139
+and the joint is empty. That's rule two, so AF and FG are both zero.
+
+46
+00:03:03,639 --> 00:03:07,649
+The other corner is the same. IJ and EJ are zero.
+
+47
+00:03:08,149 --> 00:03:14,549
+Now rule one. At joint B, the upright BG is zero. At joint D, DI is zero.
+
+48
+00:03:15,049 --> 00:03:18,899
+What about CH, in the middle? Joint C has a load,
+
+49
+00:03:18,899 --> 00:03:23,534
+so the rule can't help us there. But look at the other end.
+
+50
+00:03:23,534 --> 00:03:28,169
+Joint H is empty, and GH and HI are in line. So CH is zero.
+
+51
+00:03:28,569 --> 00:03:32,473
+If one end of a bar doesn't work, always try the other end.
+
+52
+00:03:33,073 --> 00:03:37,123
+That's seven bars gone. And now joint A only has two left,
+
+53
+00:03:37,123 --> 00:03:38,449
+so we can solve it.
+
+54
+00:03:38,949 --> 00:03:43,864
+Each support pushes up with twelve. AG goes four across and three up,
+
+55
+00:03:43,864 --> 00:03:49,065
+so three fifths of its force is vertical. That has to balance the twelve.
+
+56
+00:03:49,065 --> 00:03:51,344
+So AG is twenty, in compression.
+
+57
+00:03:52,144 --> 00:03:56,901
+So why build bars that carry nothing? One reason, you've already seen.
+
+58
+00:03:56,901 --> 00:03:57,648
+Loads move.
+
+59
+00:03:58,048 --> 00:04:02,528
+The other is buckling. Squash a long, thin bar, and it bends sideways.
+
+60
+00:04:02,528 --> 00:04:05,856
+Hold it in the middle, and it's much harder to bend.
+
+61
+00:04:06,256 --> 00:04:09,712
+So cross them out on paper, but never in real life.
+
+62
+00:04:10,512 --> 00:04:15,374
+Your turn. It's the roof again, but now the load hangs from joint C.
+
+63
+00:04:15,374 --> 00:04:17,019
+How many bars are zero?
+
+64
+00:04:17,419 --> 00:04:21,862
+Check that each joint is empty before you use a rule. Pause the video,
+
+65
+00:04:21,862 --> 00:04:22,560
+and try it.
+
+66
+00:04:28,560 --> 00:04:33,704
+Ready? On the left, BH is zero, and then CH. But now we reach joint C,
+
+67
+00:04:33,704 --> 00:04:35,835
+and the load stops the chain.
+
+68
+00:04:36,335 --> 00:04:42,130
+On the right, nothing gets in the way. FL, EL, EK, and DK are all zero.
+
+69
+00:04:42,130 --> 00:04:43,844
+So the answer is six.
+
+70
+00:04:44,644 --> 00:04:49,943
+So, one more time. Three bars, two in line, the third is zero. Two bars,
+
+71
+00:04:49,943 --> 00:04:54,948
+not in line, both are zero. And check that the joint is empty first.
+
+72
+00:04:55,548 --> 00:04:59,495
+Next time, we're moving on from trusses, and starting on beams.
+
+73
+00:04:59,995 --> 00:05:02,576
+If this saved you some work, subscribe,
+
+74
+00:05:02,576 --> 00:05:07,077
+and tell me in the comments if you got six. See you in the next one.
+

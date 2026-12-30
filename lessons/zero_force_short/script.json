@@ -1,0 +1,8 @@
+[
+["s1","Is the yellow bar a zero-force member? You've got three seconds.",3.0],
+["s2","If you said yes, you fell for the trap.",0.3],
+["s3","Here's why it's tempting. Both diagonals are zero, so cross them out. Now three bars meet at this joint, and two are in line. The rule says the third one is zero.",0.3],
+["s4","But that rule only works on an empty joint, and this one has a load hanging from it.",0.3],
+["s5","The yellow bar is the only thing that can hold it up. So it carries all eighteen kilonewtons.",0.4],
+["s6","Always check the joint first. Both rules are in the full lesson, linked below.",0.7]
+]
