@@ -13,6 +13,8 @@ Lesson 2 (method of sections): the same steps with `sections` and `sections_shor
 
 Lesson 3 (zero-force members): the same steps with `zero_force` and `zero_force_short`.
 
+Lesson 4 (beam support reactions): the same steps with `beam_reactions` and `beam_reactions_short`.
+
 - `engine/` - tools shared by every lesson
 - `lessons/<name>/script.json` - the words the narrator says
 - `output/<name>_youtube.txt` - title, description and tags to paste into YouTube

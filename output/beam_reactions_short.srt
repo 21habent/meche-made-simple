@@ -1,0 +1,40 @@
+1
+00:00:00,300 --> 00:00:04,128
+Is the left support pushing this beam up, or pulling it down?
+
+2
+00:00:04,128 --> 00:00:05,697
+You've got three seconds.
+
+3
+00:00:08,697 --> 00:00:10,041
+It's pulling down.
+
+4
+00:00:10,341 --> 00:00:14,069
+Think of a seesaw. The load hangs past the right support,
+
+5
+00:00:14,069 --> 00:00:17,339
+so it tries to tip the beam and lift the left end.
+
+6
+00:00:17,639 --> 00:00:21,948
+The left support has to hold that end down, with five kilonewtons.
+
+7
+00:00:22,248 --> 00:00:26,316
+And the right support carries the load, plus that extra pull.
+
+8
+00:00:26,316 --> 00:00:29,117
+So a ten kilonewton load gives it fifteen.
+
+9
+00:00:29,517 --> 00:00:32,899
+You only need two equations to find both numbers.
+
+10
+00:00:32,899 --> 00:00:35,107
+The full lesson is linked below.
+

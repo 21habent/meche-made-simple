@@ -1,0 +1,300 @@
+1
+00:00:00,300 --> 00:00:03,540
+This plank rests on two scales. Stand in the middle,
+
+2
+00:00:03,540 --> 00:00:05,783
+and each one reads half your weight.
+
+3
+00:00:06,183 --> 00:00:10,515
+Walk to the right, and the right scale climbs, while the left one drops.
+
+4
+00:00:10,515 --> 00:00:13,223
+But the two always add up to the same number.
+
+5
+00:00:13,623 --> 00:00:17,554
+So how much does each end carry? You only need two equations.
+
+6
+00:00:17,554 --> 00:00:20,390
+And they work for point loads, spread loads,
+
+7
+00:00:20,390 --> 00:00:22,775
+and beams that hang past the support.
+
+8
+00:00:23,475 --> 00:00:27,977
+On paper, the plank becomes a beam, and the scales become supports.
+
+9
+00:00:27,977 --> 00:00:31,539
+The left one is a pin, and the right one is a roller.
+
+10
+00:00:31,939 --> 00:00:36,586
+Each support pushes up on the beam. Those pushes are called reactions,
+
+11
+00:00:36,586 --> 00:00:38,445
+and we'll name them A and B.
+
+12
+00:00:38,845 --> 00:00:43,654
+A pin can also push sideways. But nothing pushes this beam sideways,
+
+13
+00:00:43,654 --> 00:00:45,139
+so that part is zero.
+
+14
+00:00:45,839 --> 00:00:49,243
+Equation one. The beam isn't moving up or down,
+
+15
+00:00:49,243 --> 00:00:52,431
+so the forces up must equal the forces down.
+
+16
+00:00:52,831 --> 00:00:56,117
+That's not enough by itself. If A plus B is forty,
+
+17
+00:00:56,117 --> 00:00:59,337
+it could be twenty and twenty, or ten and thirty.
+
+18
+00:00:59,837 --> 00:01:03,458
+So here's equation two. The beam isn't turning either.
+
+19
+00:01:03,458 --> 00:01:07,816
+The turning effect of a force is called a moment. It's the force,
+
+20
+00:01:07,816 --> 00:01:10,632
+times its distance from the turning point.
+
+21
+00:01:11,032 --> 00:01:12,663
+It works like a seesaw.
+
+22
+00:01:12,663 --> 00:01:16,493
+A small push far away can balance a big push close in.
+
+23
+00:01:16,993 --> 00:01:20,742
+And here's the trick. Pick one support as the turning point.
+
+24
+00:01:20,742 --> 00:01:23,991
+The reaction there has no distance, so it drops out.
+
+25
+00:01:24,791 --> 00:01:27,060
+Let's use it. An eight metre beam,
+
+26
+00:01:27,060 --> 00:01:31,530
+with forty kilonewtons sitting six metres from A. Before any maths,
+
+27
+00:01:31,530 --> 00:01:33,132
+which side carries more?
+
+28
+00:01:33,932 --> 00:01:37,840
+The load is closer to B, so B should be bigger. Remember that,
+
+29
+00:01:37,840 --> 00:01:39,479
+because it's a free check.
+
+30
+00:01:39,879 --> 00:01:43,483
+Take moments about A. The load turns the beam one way.
+
+31
+00:01:43,483 --> 00:01:47,153
+That's forty times six, which is two hundred and forty.
+
+32
+00:01:47,553 --> 00:01:50,994
+B turns it back the other way, from eight metres out.
+
+33
+00:01:50,994 --> 00:01:55,084
+So B times eight equals two hundred and forty, and B is thirty.
+
+34
+00:01:55,484 --> 00:02:00,071
+Now equation one. A plus thirty equals forty, so A is ten.
+
+35
+00:02:00,471 --> 00:02:03,265
+And B is the bigger one, just like we said.
+
+36
+00:02:04,065 --> 00:02:07,892
+Next, a spread load. Six kilonewtons on every metre,
+
+37
+00:02:07,892 --> 00:02:12,160
+over the first four metres. And a sixteen kilonewton load,
+
+38
+00:02:12,160 --> 00:02:13,559
+five metres from A.
+
+39
+00:02:13,959 --> 00:02:16,373
+Turn the spread load into one arrow.
+
+40
+00:02:16,373 --> 00:02:19,190
+Six times four is twenty-four kilonewtons,
+
+41
+00:02:19,190 --> 00:02:21,873
+and it acts at the middle of the spread.
+
+42
+00:02:22,273 --> 00:02:26,458
+Careful here. That's the middle of the load, not the middle of the beam.
+
+43
+00:02:26,458 --> 00:02:27,969
+So it's two metres from A.
+
+44
+00:02:28,369 --> 00:02:32,111
+Moments about A. Twenty-four times two is forty-eight.
+
+45
+00:02:32,111 --> 00:02:34,813
+Sixteen times five is eighty. Together,
+
+46
+00:02:34,813 --> 00:02:37,308
+that's one hundred and twenty-eight.
+
+47
+00:02:37,708 --> 00:02:39,361
+B is eight metres away.
+
+48
+00:02:39,361 --> 00:02:44,535
+So B is one hundred and twenty-eight divided by eight, which is sixteen.
+
+49
+00:02:44,935 --> 00:02:49,436
+The total load is forty. Take away sixteen, and A is twenty-four.
+
+50
+00:02:50,236 --> 00:02:55,121
+Now hang the load past the support. The supports are six metres apart,
+
+51
+00:02:55,121 --> 00:02:58,471
+and twelve kilonewtons hangs nine metres from A.
+
+52
+00:02:58,871 --> 00:03:03,316
+Same two equations. Twelve times nine is one hundred and eight.
+
+53
+00:03:03,316 --> 00:03:08,044
+Divide by six, and B is eighteen. That's more than the load itself.
+
+54
+00:03:08,444 --> 00:03:12,796
+Then A plus eighteen equals twelve. So A is minus six.
+
+55
+00:03:13,196 --> 00:03:17,804
+The minus sign isn't a mistake. It means the support has to pull down,
+
+56
+00:03:17,804 --> 00:03:21,623
+instead of pushing up. The load is trying to tip the beam.
+
+57
+00:03:22,023 --> 00:03:25,799
+A scale can't pull a plank down, so the plank would tip.
+
+58
+00:03:25,799 --> 00:03:28,295
+A real beam has to be held down at A.
+
+59
+00:03:29,095 --> 00:03:33,929
+Your turn. A ten metre beam, with ten kilonewtons at two metres,
+
+60
+00:03:33,929 --> 00:03:39,292
+and four kilonewtons per metre over the last five metres. Find A and B.
+
+61
+00:03:39,692 --> 00:03:41,313
+Pause the video, and try it.
+
+62
+00:03:47,313 --> 00:03:50,594
+Ready? The spread load adds up to twenty kilonewtons,
+
+63
+00:03:50,594 --> 00:03:53,628
+and its middle is seven and a half metres from A.
+
+64
+00:03:54,028 --> 00:03:57,025
+Moments about A. Ten times two is twenty.
+
+65
+00:03:57,025 --> 00:04:01,044
+Twenty times seven and a half is one hundred and fifty.
+
+66
+00:04:01,044 --> 00:04:05,868
+That's one hundred and seventy, divided by ten. So B is seventeen.
+
+67
+00:04:06,268 --> 00:04:09,276
+The total load is thirty, so A is thirteen.
+
+68
+00:04:10,076 --> 00:04:14,625
+So, one more time. Swap any spread load for one arrow at its middle.
+
+69
+00:04:14,625 --> 00:04:18,506
+Take moments about one support, to get the other reaction.
+
+70
+00:04:18,506 --> 00:04:21,383
+Then up equals down gives you the last one.
+
+71
+00:04:21,983 --> 00:04:24,542
+Next time, we'll look inside the beam,
+
+72
+00:04:24,542 --> 00:04:27,572
+with shear force and bending moment diagrams.
+
+73
+00:04:28,072 --> 00:04:29,686
+If this helped, subscribe,
+
+74
+00:04:29,686 --> 00:04:33,536
+and tell me in the comments if you got thirteen and seventeen.
+
+75
+00:04:33,536 --> 00:04:35,027
+See you in the next one.
+

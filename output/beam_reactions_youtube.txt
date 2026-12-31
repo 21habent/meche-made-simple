@@ -1,0 +1,40 @@
+TITLE
+Beam Support Reactions With Just 2 Equations (Statics)
+
+DESCRIPTION
+Learn how to find the support reactions of a beam with 2 equations: up equals down, and moments about a support. We work through a point load, a spread load (distributed load) and a load that hangs past the support, where one reaction comes out negative. Then there's one for you to try.
+
+CHAPTERS
+0:00 A plank on two scales
+0:23 Supports and reactions
+0:45 The 2 equations
+1:24 Example 1: one load
+2:04 Example 2: a spread load
+2:50 Load past the support (negative reaction)
+3:29 Practice problem
+4:10 Recap
+
+PRACTICE PROBLEM ANSWER
+A = 13 kN, B = 17 kN (both pushing up)
+
+More statics:
+Zero-force members: https://youtu.be/zSCmStWWJ8I
+Method of joints: https://youtu.be/cdv36EkQ9sg
+
+Which statics topic are you stuck on? Tell me in the comments.
+
+#statics #engineering #mechanicalengineering
+
+TAGS
+beam support reactions, support reactions, reaction forces beam, how to find support reactions, simply supported beam, distributed load, overhanging beam, moments, statics, engineering mechanics, mechanical engineering, civil engineering
+
+SETTINGS
+Visibility: Private first, then Public once the checks pass
+Audience: No, it's not made for kids
+Category: Education
+Language: English
+Captions: upload beam_reactions.srt
+Playlist: Statics
+
+PINNED COMMENT
+Did you get A = 13 and B = 17? If you got B = 12, check where you put the spread load's arrow.

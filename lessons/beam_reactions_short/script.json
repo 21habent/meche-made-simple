@@ -1,0 +1,8 @@
+[
+["s1","Is the left support pushing this beam up, or pulling it down? You've got three seconds.",3.0],
+["s2","It's pulling down.",0.3],
+["s3","Think of a seesaw. The load hangs past the right support, so it tries to tip the beam and lift the left end.",0.3],
+["s4","The left support has to hold that end down, with five kilonewtons.",0.3],
+["s5","And the right support carries the load, plus that extra pull. So a ten kilonewton load gives it fifteen.",0.4],
+["s6","You only need two equations to find both numbers. The full lesson is linked below.",0.7]
+]
