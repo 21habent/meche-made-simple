@@ -1,0 +1,8 @@
+[
+["s1","Where does this beam bend the most? {A}, {B}, or {C}? You've got three seconds.",3.0],
+["s2","It's {B}.",0.3],
+["s3","{A} is the middle of the load. {C} is the middle of the beam. Both look right, and both are wrong.",0.3],
+["s4","Here's why. Follow the forces from left to right. Start at twelve, and lose four for every metre of load.",0.3],
+["s5","After three metres, you hit zero. That's {B}, and that's where a beam like this bends the most.",0.4],
+["s6","It's called a shear force diagram. Learn to draw one in the full lesson, linked below.",0.7]
+]

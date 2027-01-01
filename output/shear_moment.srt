@@ -1,0 +1,276 @@
+1
+00:00:00,300 --> 00:00:03,884
+Push down on this stick until it snaps. Where does it break?
+
+2
+00:00:04,784 --> 00:00:07,648
+Not in the middle. It breaks right under the push,
+
+3
+00:00:07,648 --> 00:00:10,053
+because that's where it bends the hardest.
+
+4
+00:00:10,453 --> 00:00:13,044
+Two graphs show you that spot on a beam.
+
+5
+00:00:13,044 --> 00:00:16,607
+They're called shear force and bending moment diagrams,
+
+6
+00:00:16,607 --> 00:00:19,392
+and you can draw both without any calculus.
+
+7
+00:00:20,092 --> 00:00:24,444
+So what do they show? Picture slicing through the beam at any point.
+
+8
+00:00:24,444 --> 00:00:27,836
+Something inside has to hold the two pieces together.
+
+9
+00:00:28,236 --> 00:00:31,927
+Shear force is what stops the pieces sliding past each other.
+
+10
+00:00:32,327 --> 00:00:36,060
+Bending moment is what stops the beam folding at the slice.
+
+11
+00:00:36,460 --> 00:00:40,449
+The diagrams plot those two numbers, all the way along the beam.
+
+12
+00:00:41,149 --> 00:00:46,098
+Here's a six metre beam, with nine kilonewtons, two metres from the left.
+
+13
+00:00:46,098 --> 00:00:48,742
+Using the two equations from last time,
+
+14
+00:00:48,742 --> 00:00:51,453
+the supports push up with six and three.
+
+15
+00:00:51,853 --> 00:00:55,688
+Start with shear. Walk along the beam from left to right,
+
+16
+00:00:55,688 --> 00:01:00,600
+and just follow the arrows. The support pushes up six, so jump up to six.
+
+17
+00:01:01,000 --> 00:01:04,934
+Nothing happens for two metres, so the line stays flat.
+
+18
+00:01:04,934 --> 00:01:09,512
+Then the load pushes down nine. So drop by nine, to minus three.
+
+19
+00:01:09,912 --> 00:01:13,101
+Flat again, until the right support pushes up three.
+
+20
+00:01:13,101 --> 00:01:17,272
+And we're back at zero. If you don't end at zero, something's wrong.
+
+21
+00:01:17,772 --> 00:01:19,330
+Now for the area trick.
+
+22
+00:01:19,330 --> 00:01:23,938
+The bending moment at any point is the area under the shear diagram,
+
+23
+00:01:23,938 --> 00:01:25,089
+up to that point.
+
+24
+00:01:25,489 --> 00:01:29,272
+The first block is six tall and two wide. That's twelve.
+
+25
+00:01:29,272 --> 00:01:33,596
+So the moment climbs in a straight line, from zero up to twelve.
+
+26
+00:01:33,996 --> 00:01:37,335
+The next block is below the line, so it takes away.
+
+27
+00:01:37,335 --> 00:01:40,673
+Three times four is twelve, and we're back to zero.
+
+28
+00:01:41,073 --> 00:01:45,831
+So the biggest moment is twelve, right under the load. Just like the stick.
+
+29
+00:01:46,231 --> 00:01:50,889
+Now look at the shear there. It crosses zero. That's how you find the peak.
+
+30
+00:01:50,889 --> 00:01:53,249
+Look for where the shear crosses zero.
+
+31
+00:01:54,049 --> 00:01:58,836
+Next, a spread load. Four kilonewtons on every metre, for six metres.
+
+32
+00:01:58,836 --> 00:02:02,860
+That's twenty-four in total, so each support takes twelve.
+
+33
+00:02:03,260 --> 00:02:07,585
+Shear starts at twelve. But the load comes on a bit at a time,
+
+34
+00:02:07,585 --> 00:02:11,073
+so now the line slopes. It loses four every metre,
+
+35
+00:02:11,073 --> 00:02:12,817
+and ends at minus twelve.
+
+36
+00:02:13,217 --> 00:02:16,481
+Then the support pushes up twelve. Back to zero.
+
+37
+00:02:16,881 --> 00:02:20,436
+It crosses zero at three metres, so that's the peak.
+
+38
+00:02:20,436 --> 00:02:25,085
+The area up to there is a triangle. Half, times three, times twelve,
+
+39
+00:02:25,085 --> 00:02:25,905
+is eighteen.
+
+40
+00:02:26,305 --> 00:02:30,885
+This time, the moment is a curve. It climbs fast where the shear is big,
+
+41
+00:02:30,885 --> 00:02:33,303
+and goes flat where the shear is zero.
+
+42
+00:02:34,103 --> 00:02:36,655
+Last one. Six kilonewtons per metre,
+
+43
+00:02:36,655 --> 00:02:40,697
+but only on the first four metres of an eight metre beam.
+
+44
+00:02:40,697 --> 00:02:43,745
+The supports push up with eighteen and six.
+
+45
+00:02:44,145 --> 00:02:47,264
+So where's the peak? It's not in the middle of the beam,
+
+46
+00:02:47,264 --> 00:02:49,436
+and it's not in the middle of the load.
+
+47
+00:02:49,836 --> 00:02:52,893
+Start at eighteen, and lose six every metre.
+
+48
+00:02:52,893 --> 00:02:57,964
+Eighteen divided by six is three. So the shear hits zero at three metres.
+
+49
+00:02:58,364 --> 00:03:02,475
+The triangle is half, times three, times eighteen. Twenty-seven.
+
+50
+00:03:02,475 --> 00:03:04,145
+That's the biggest moment.
+
+51
+00:03:04,545 --> 00:03:07,647
+After that, a small triangle takes away three,
+
+52
+00:03:07,647 --> 00:03:12,503
+and a long block takes away twenty-four. Back to zero, so it checks out.
+
+53
+00:03:13,303 --> 00:03:17,892
+Your turn. An eight metre beam, with ten kilonewtons at two metres,
+
+54
+00:03:17,892 --> 00:03:22,617
+and six kilonewtons at six metres. What's the biggest bending moment,
+
+55
+00:03:22,617 --> 00:03:23,713
+and where is it?
+
+56
+00:03:24,113 --> 00:03:28,711
+Find the supports first, then the shear, then the areas. Pause the video,
+
+57
+00:03:28,711 --> 00:03:29,404
+and try it.
+
+58
+00:03:35,404 --> 00:03:40,319
+Ready? The supports push up with nine and seven. So the shear goes nine,
+
+59
+00:03:40,319 --> 00:03:41,889
+minus one, minus seven.
+
+60
+00:03:42,289 --> 00:03:46,474
+It crosses zero at the first load. Nine times two is eighteen.
+
+61
+00:03:46,474 --> 00:03:50,524
+So the biggest moment is eighteen, two metres from the left.
+
+62
+00:03:50,924 --> 00:03:54,632
+Check the rest. Take away four, then take away fourteen,
+
+63
+00:03:54,632 --> 00:03:56,023
+and you land on zero.
+
+64
+00:03:56,823 --> 00:04:00,638
+So, one more time. Follow the arrows to draw the shear.
+
+65
+00:04:00,638 --> 00:04:03,066
+Add up its areas to get the moment.
+
+66
+00:04:03,066 --> 00:04:06,188
+And the peak is where the shear crosses zero.
+
+67
+00:04:06,788 --> 00:04:10,991
+Next time, we'll use that peak to find the stress inside the beam.
+
+68
+00:04:11,491 --> 00:04:16,000
+If this helped, subscribe, and tell me in the comments if you got eighteen.
+
+69
+00:04:16,000 --> 00:04:17,443
+See you in the next one.
+

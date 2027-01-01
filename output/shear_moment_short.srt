@@ -1,0 +1,40 @@
+1
+00:00:00,300 --> 00:00:05,143
+Where does this beam bend the most? A, B, or C? You've got three seconds.
+
+2
+00:00:08,143 --> 00:00:09,124
+It's B.
+
+3
+00:00:09,424 --> 00:00:14,177
+A is the middle of the load. C is the middle of the beam. Both look right,
+
+4
+00:00:14,177 --> 00:00:15,397
+and both are wrong.
+
+5
+00:00:15,697 --> 00:00:20,030
+Here's why. Follow the forces from left to right. Start at twelve,
+
+6
+00:00:20,030 --> 00:00:22,524
+and lose four for every metre of load.
+
+7
+00:00:22,824 --> 00:00:25,646
+After three metres, you hit zero. That's B,
+
+8
+00:00:25,646 --> 00:00:28,861
+and that's where a beam like this bends the most.
+
+9
+00:00:29,261 --> 00:00:33,978
+It's called a shear force diagram. Learn to draw one in the full lesson,
+
+10
+00:00:33,978 --> 00:00:34,829
+linked below.
+

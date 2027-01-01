@@ -1,0 +1,39 @@
+TITLE
+Shear Force and Bending Moment Diagrams: The Area Trick (No Calculus)
+
+DESCRIPTION
+Learn how to draw shear force and bending moment diagrams without calculus. Follow the arrows to draw the shear, then add up its areas to get the moment. We work through a point load, a spread load (UDL) and a half-covered beam, then there's one for you to try.
+
+CHAPTERS
+0:00 Where does the stick break?
+0:20 What shear and moment mean
+0:41 Example 1: one load
+1:54 Example 2: a spread load
+2:34 Example 3: half covered
+3:13 Practice problem
+3:56 Recap
+
+PRACTICE PROBLEM ANSWER
+Supports: 9 kN and 7 kN. Biggest bending moment: 18 kN·m, 2 m from the left.
+
+Need the support reactions first? https://youtu.be/aTbKYVENfmI
+
+Note: some courses draw the moment diagram upside down. The sizes are the same.
+
+Which topic are you stuck on? Tell me in the comments.
+
+#statics #engineering #mechanicalengineering
+
+TAGS
+shear force and bending moment diagrams, shear force diagram, bending moment diagram, SFD and BMD, shear and moment diagrams, area method, UDL, simply supported beam, statics, strength of materials, mechanical engineering, civil engineering
+
+SETTINGS
+Visibility: Private first, then Public once the checks pass
+Audience: No, it's not made for kids
+Category: Education
+Language: English
+Captions: upload shear_moment.srt
+Playlist: Statics
+
+PINNED COMMENT
+What was your biggest moment in the practice problem? If you got 14, you stopped at the second load.
