@@ -1,0 +1,19 @@
+TITLE
+Same Ruler, How Many Times Stiffer? 10, 30 or 100
+
+DESCRIPTION
+Lay it flat and it bends. Turn it on its edge and it hardly moves.
+Full lesson: LINK
+
+#Shorts #statics #engineering
+
+TAGS
+moment of inertia, stiffness, beam bending, physics, statics, mechanical engineering, civil engineering
+
+SETTINGS
+Audience: No, it's not made for kids
+Category: Education
+Related video: choose the full lesson
+
+PINNED COMMENT
+What was your first guess: 10, 30 or 100?

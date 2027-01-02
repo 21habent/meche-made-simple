@@ -1,0 +1,248 @@
+1
+00:00:00,300 --> 00:00:05,014
+Push on a ruler lying flat, and it bends easily. Turn it on its edge,
+
+2
+00:00:05,014 --> 00:00:06,380
+and it hardly moves.
+
+3
+00:00:06,880 --> 00:00:10,709
+It's the same ruler, and the same plastic. But on its edge,
+
+4
+00:00:10,709 --> 00:00:13,045
+this one is a hundred times stiffer.
+
+5
+00:00:13,445 --> 00:00:17,390
+The number behind that is called the second moment of area,
+
+6
+00:00:17,390 --> 00:00:20,933
+or area moment of inertia. Here's how to work it out.
+
+7
+00:00:21,633 --> 00:00:26,295
+So why does turning it matter? When a beam bends, one side gets squashed,
+
+8
+00:00:26,295 --> 00:00:30,956
+and the other side gets stretched. The middle line stays the same length.
+
+9
+00:00:31,356 --> 00:00:35,132
+So the material furthest from the middle does most of the work.
+
+10
+00:00:35,132 --> 00:00:37,649
+The material near the middle hardly helps.
+
+11
+00:00:38,049 --> 00:00:42,798
+The second moment of area, I, adds that up. Every bit of area counts,
+
+12
+00:00:42,798 --> 00:00:47,341
+times its distance from the middle, squared. Go twice as far away,
+
+13
+00:00:47,341 --> 00:00:49,612
+and it counts four times as much.
+
+14
+00:00:50,012 --> 00:00:54,106
+For a rectangle, that works out as width, times height cubed,
+
+15
+00:00:54,106 --> 00:00:58,737
+divided by twelve. Height means the side that lines up with the push.
+
+16
+00:00:59,437 --> 00:01:03,597
+Try it on a plank. It's four centimetres wide, and twelve tall.
+
+17
+00:01:03,997 --> 00:01:09,135
+Twelve cubed is one thousand, seven hundred and twenty-eight. Times four,
+
+18
+00:01:09,135 --> 00:01:12,935
+divided by twelve, gives five hundred and seventy-six.
+
+19
+00:01:12,935 --> 00:01:16,243
+The units are centimetres to the power of four.
+
+20
+00:01:16,643 --> 00:01:21,918
+Now lay it flat. Twelve wide, and four tall. Four cubed is sixty-four.
+
+21
+00:01:21,918 --> 00:01:25,837
+Times twelve, divided by twelve, is just sixty-four.
+
+22
+00:01:26,237 --> 00:01:31,016
+Same plank, same area, but nine times less stiff. Height is what counts.
+
+23
+00:01:31,816 --> 00:01:35,958
+That's why steel beams are shaped like this. Here's an I beam.
+
+24
+00:01:35,958 --> 00:01:40,435
+It's twelve wide, sixteen tall, and two centimetres thick all over.
+
+25
+00:01:40,835 --> 00:01:44,933
+Start with the full rectangle. Twelve times sixteen cubed,
+
+26
+00:01:44,933 --> 00:01:48,536
+divided by twelve, is four thousand and ninety-six.
+
+27
+00:01:48,936 --> 00:01:53,744
+Now take away the empty parts. Together, they're ten wide and twelve tall.
+
+28
+00:01:53,744 --> 00:01:56,603
+That's one thousand, four hundred and forty.
+
+29
+00:01:56,603 --> 00:02:00,307
+They share the same middle line, so we can just subtract.
+
+30
+00:02:00,707 --> 00:02:04,141
+And that leaves two thousand, six hundred and fifty-six.
+
+31
+00:02:04,541 --> 00:02:07,673
+So it uses less than forty percent of the metal,
+
+32
+00:02:07,673 --> 00:02:12,435
+but keeps about sixty-five percent of the stiffness. That's a great deal.
+
+33
+00:02:13,235 --> 00:02:16,454
+But what if the pieces don't share a middle line?
+
+34
+00:02:16,454 --> 00:02:20,659
+Here's the T from last time. Its centroid is ten centimetres up.
+
+35
+00:02:21,059 --> 00:02:24,132
+Each piece has its own I, about its own centre.
+
+36
+00:02:24,132 --> 00:02:26,094
+That's sixty-four for the top,
+
+37
+00:02:26,094 --> 00:02:29,101
+and five hundred and seventy-six for the stem.
+
+38
+00:02:29,501 --> 00:02:34,230
+But both of those centres sit four centimetres away from the centroid.
+
+39
+00:02:34,230 --> 00:02:37,676
+So for each piece, add area times distance squared.
+
+40
+00:02:37,676 --> 00:02:41,661
+Forty-eight times sixteen is seven hundred and sixty-eight.
+
+41
+00:02:42,061 --> 00:02:46,776
+Add it all up, and you get two thousand, one hundred and seventy-six.
+
+42
+00:02:46,776 --> 00:02:50,808
+Adding that extra part is called the parallel axis theorem.
+
+43
+00:02:51,608 --> 00:02:55,460
+Your turn. Here's a smaller T. The top is six by two,
+
+44
+00:02:55,460 --> 00:03:00,184
+and the stem is two by six. Find the centroid first, then find I.
+
+45
+00:03:00,584 --> 00:03:05,228
+For each piece, take its own I, then add area times distance squared.
+
+46
+00:03:05,228 --> 00:03:07,112
+Pause the video, and try it.
+
+47
+00:03:13,112 --> 00:03:17,350
+Ready? Both areas are twelve, with centres at seven and three.
+
+48
+00:03:17,350 --> 00:03:19,196
+So the centroid is five up,
+
+49
+00:03:19,196 --> 00:03:22,477
+and each centre is two centimetres away from it.
+
+50
+00:03:22,877 --> 00:03:26,160
+On their own, the pieces give four, and thirty-six.
+
+51
+00:03:26,160 --> 00:03:30,216
+Then add twelve times four, which is forty-eight, for each one.
+
+52
+00:03:30,616 --> 00:03:35,416
+Four, plus thirty-six, plus ninety-six, is one hundred and thirty-six.
+
+53
+00:03:35,816 --> 00:03:39,272
+If you got forty, you forgot to add the distance part.
+
+54
+00:03:40,072 --> 00:03:44,234
+So, one more time. Area far from the middle counts the most.
+
+55
+00:03:44,234 --> 00:03:48,395
+For a rectangle, it's width times height cubed, over twelve.
+
+56
+00:03:48,395 --> 00:03:51,378
+And if a piece sits away from the centroid,
+
+57
+00:03:51,378 --> 00:03:53,597
+add area times distance squared.
+
+58
+00:03:54,197 --> 00:03:57,879
+Next time, we'll put this together with the bending moment,
+
+59
+00:03:57,879 --> 00:04:00,000
+and find the stress inside a beam.
+
+60
+00:04:00,500 --> 00:04:02,102
+If this helped, subscribe,
+
+61
+00:04:02,102 --> 00:04:06,168
+and tell me in the comments if you got one hundred and thirty-six.
+
+62
+00:04:06,168 --> 00:04:07,647
+See you in the next one.
+

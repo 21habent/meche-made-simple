@@ -1,0 +1,264 @@
+1
+00:00:00,300 --> 00:00:04,503
+Try to balance this cardboard L on one fingertip, lying flat.
+
+2
+00:00:06,103 --> 00:00:10,374
+You can't. Its balance point isn't on the cardboard. It's out here,
+
+3
+00:00:10,374 --> 00:00:11,649
+in the empty corner.
+
+4
+00:00:12,049 --> 00:00:14,023
+That point is called the centroid,
+
+5
+00:00:14,023 --> 00:00:17,447
+and you can find it for any shape like this in three steps.
+
+6
+00:00:18,147 --> 00:00:20,857
+So why is it out there? Think of a seesaw.
+
+7
+00:00:20,857 --> 00:00:23,437
+Two equal weights balance in the middle.
+
+8
+00:00:23,837 --> 00:00:27,763
+Make one side heavier, and the balance point slides towards it.
+
+9
+00:00:28,163 --> 00:00:32,899
+A shape works the same way. Bigger pieces pull the centroid towards them.
+
+10
+00:00:33,299 --> 00:00:37,281
+So step one, split the shape into rectangles. Step two,
+
+11
+00:00:37,281 --> 00:00:41,481
+find each area and each centre. Step three, multiply, add,
+
+12
+00:00:41,481 --> 00:00:43,581
+and divide by the total area.
+
+13
+00:00:44,281 --> 00:00:49,521
+Here's our L. Ten centimetres wide, twelve tall, and two centimetres thick.
+
+14
+00:00:49,521 --> 00:00:51,407
+Cut it into two rectangles.
+
+15
+00:00:51,807 --> 00:00:55,628
+The tall one is two by twelve, so its area is twenty-four.
+
+16
+00:00:55,628 --> 00:00:58,527
+The foot is eight by two, so that's sixteen.
+
+17
+00:00:58,927 --> 00:01:03,104
+Now the centres. Measure everything from the bottom left corner.
+
+18
+00:01:03,104 --> 00:01:06,564
+The tall piece has its centre one across, and six up.
+
+19
+00:01:06,964 --> 00:01:10,059
+The foot starts two across, and it's eight wide.
+
+20
+00:01:10,059 --> 00:01:12,639
+So its centre is six across, and one up.
+
+21
+00:01:13,139 --> 00:01:18,620
+So how far across is the centroid? Take area times distance for each piece.
+
+22
+00:01:18,620 --> 00:01:23,955
+Twenty-four times one, plus sixteen times six, is one hundred and twenty.
+
+23
+00:01:24,355 --> 00:01:29,261
+Divide by the total area, which is forty. That's three centimetres across.
+
+24
+00:01:29,661 --> 00:01:34,837
+Same again for the height. Twenty-four times six, plus sixteen times one,
+
+25
+00:01:34,837 --> 00:01:39,091
+is one hundred and sixty. Divide by forty, and it's four up.
+
+26
+00:01:39,491 --> 00:01:44,335
+Three across, four up. But the cardboard is only two centimetres thick.
+
+27
+00:01:44,335 --> 00:01:46,723
+So that point really is in the air.
+
+28
+00:01:47,523 --> 00:01:50,620
+Next, a T shape. The left and right sides match,
+
+29
+00:01:50,620 --> 00:01:55,331
+so the centroid has to sit on the centre line. That's half the work done.
+
+30
+00:01:55,731 --> 00:02:00,343
+So we only need the height. The top is twelve by four. That's forty-eight,
+
+31
+00:02:00,343 --> 00:02:02,088
+with its centre fourteen up.
+
+32
+00:02:02,488 --> 00:02:05,934
+The stem is four by twelve. That's also forty-eight,
+
+33
+00:02:05,934 --> 00:02:07,459
+with its centre six up.
+
+34
+00:02:07,859 --> 00:02:12,369
+Equal areas, so the centroid is halfway between fourteen and six.
+
+35
+00:02:12,369 --> 00:02:14,173
+That's ten centimetres up.
+
+36
+00:02:14,973 --> 00:02:18,031
+What about a hole? Here's a plate, twelve by eight,
+
+37
+00:02:18,031 --> 00:02:19,709
+with a window cut out of it.
+
+38
+00:02:20,109 --> 00:02:24,515
+First, pretend the hole isn't there. The full plate is ninety-six,
+
+39
+00:02:24,515 --> 00:02:26,317
+with its centre six across.
+
+40
+00:02:26,717 --> 00:02:31,411
+Now take the hole away. It's four by six, so that's minus twenty-four,
+
+41
+00:02:31,411 --> 00:02:33,288
+with its centre nine across.
+
+42
+00:02:33,688 --> 00:02:37,381
+Ninety-six times six, minus twenty-four times nine,
+
+43
+00:02:37,381 --> 00:02:42,595
+is three hundred and sixty. Divide by the area that's left, seventy-two.
+
+44
+00:02:42,595 --> 00:02:43,971
+That's five across.
+
+45
+00:02:44,371 --> 00:02:46,454
+It moved left, away from the hole.
+
+46
+00:02:46,454 --> 00:02:49,640
+That's a quick way to check your answer makes sense.
+
+47
+00:02:50,440 --> 00:02:55,276
+Your turn. The bottom is ten by four. The block on top is four by five,
+
+48
+00:02:55,276 --> 00:02:58,205
+lined up on the left. Where's the centroid?
+
+49
+00:02:58,605 --> 00:03:03,647
+Split it, find the areas and the centres, then multiply, add, and divide.
+
+50
+00:03:03,647 --> 00:03:05,581
+Pause the video, and try it.
+
+51
+00:03:11,581 --> 00:03:14,211
+Ready? The areas are forty and twenty.
+
+52
+00:03:14,211 --> 00:03:19,125
+The bottom's centre is five across and two up. The top's is two across,
+
+53
+00:03:19,125 --> 00:03:20,648
+and six and a half up.
+
+54
+00:03:21,048 --> 00:03:26,052
+Across, two hundred plus forty is two hundred and forty. Divide by sixty,
+
+55
+00:03:26,052 --> 00:03:27,149
+and that's four.
+
+56
+00:03:27,549 --> 00:03:31,604
+Up, eighty plus one hundred and thirty is two hundred and ten.
+
+57
+00:03:31,604 --> 00:03:34,547
+Divide by sixty, and that's three and a half.
+
+58
+00:03:34,947 --> 00:03:38,897
+If you got three and a half across, you averaged the two centres,
+
+59
+00:03:38,897 --> 00:03:40,173
+and forgot the areas.
+
+60
+00:03:40,973 --> 00:03:45,432
+So, one more time. Split the shape. Find each area and centre.
+
+61
+00:03:45,432 --> 00:03:50,467
+Then multiply, add, and divide by the total. And for a hole, subtract.
+
+62
+00:03:51,067 --> 00:03:55,158
+We need this point to find the stress inside a beam. Next time,
+
+63
+00:03:55,158 --> 00:03:59,963
+we'll see why a ruler bends when it's flat, but not when it's on its edge.
+
+64
+00:04:00,463 --> 00:04:02,094
+If this helped, subscribe,
+
+65
+00:04:02,094 --> 00:04:05,293
+and tell me in the comments if you got four across.
+
+66
+00:04:05,293 --> 00:04:06,799
+See you in the next one.
+

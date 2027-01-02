@@ -1,0 +1,8 @@
+[
+["s1","Where do you put one finger to balance this {L}? {A}, {B}, or {C}? You've got three seconds.",3.0],
+["s2","None of them. It falls off every time.",0.3],
+["s3","The balance point is here, in the empty corner. The full lesson shows how to find it for any shape. It's linked below.",0.3],
+["s4","Here's why. The tall piece has an area of twenty-four. The foot has sixteen. Each one pulls the balance point towards itself.",0.3],
+["s5","The pulls even out three centimetres across, and four up. But the cardboard is only two centimetres thick.",0.3],
+["s6","So your finger would be touching nothing.",0.9]
+]

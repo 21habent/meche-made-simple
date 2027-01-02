@@ -1,0 +1,8 @@
+[
+["s1","This concrete beam is about to crack. Does it start at {A}, {B}, or {C}? You've got three seconds.",3.0],
+["s2","It's {C}. Right at the bottom.",0.3],
+["s3","The full lesson shows how to work out the stress there. It's linked below.",0.3],
+["s4","Here's why. When a beam sags, the top gets squashed, and the bottom gets stretched.",0.3],
+["s5","Concrete is strong when you squash it. But it's roughly ten times weaker when you stretch it.",0.3],
+["s6","That's why builders put steel bars near the bottom.",0.9]
+]

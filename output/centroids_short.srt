@@ -1,0 +1,40 @@
+1
+00:00:00,300 --> 00:00:04,370
+Where do you put one finger to balance this L? A, B, or C?
+
+2
+00:00:04,370 --> 00:00:06,124
+You've got three seconds.
+
+3
+00:00:09,124 --> 00:00:11,727
+None of them. It falls off every time.
+
+4
+00:00:12,027 --> 00:00:14,992
+The balance point is here, in the empty corner.
+
+5
+00:00:14,992 --> 00:00:19,408
+The full lesson shows how to find it for any shape. It's linked below.
+
+6
+00:00:19,708 --> 00:00:23,471
+Here's why. The tall piece has an area of twenty-four.
+
+7
+00:00:23,471 --> 00:00:28,348
+The foot has sixteen. Each one pulls the balance point towards itself.
+
+8
+00:00:28,648 --> 00:00:32,423
+The pulls even out three centimetres across, and four up.
+
+9
+00:00:32,423 --> 00:00:35,603
+But the cardboard is only two centimetres thick.
+
+10
+00:00:35,903 --> 00:00:38,271
+So your finger would be touching nothing.
+

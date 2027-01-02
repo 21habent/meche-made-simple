@@ -1,0 +1,8 @@
+[
+["s1","Same ruler. One's lying flat, and one's on its edge. How many times stiffer is the edge? Ten, thirty, or a hundred?",3.0],
+["s2","A hundred times.",0.3],
+["s3","Same plastic, same ruler. You only turned it. The full lesson shows how to work this out for any beam. It's linked below.",0.3],
+["s4","Here's why. Stiffness goes with the width, times the height cubed. On its edge, this ruler is ten times taller.",0.3],
+["s5","Ten cubed is a thousand. But it's also ten times narrower, so divide by ten. That leaves a hundred.",0.3],
+["s6","So if you want a stiff beam, stand it up tall.",0.9]
+]

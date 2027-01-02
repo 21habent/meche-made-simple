@@ -1,0 +1,39 @@
+TITLE
+Area Moment of Inertia Made Simple: I Beams, T Beams and the Parallel Axis Theorem
+
+DESCRIPTION
+Learn what the area moment of inertia (second moment of area) means and how to work it out. We use bh³/12 on a plank, subtract to get an I beam, then use the parallel axis theorem on a T beam. There's one for you to try at the end.
+
+CHAPTERS
+0:00 Why a ruler is stiffer on its edge
+0:21 What moment of inertia measures
+0:59 Example 1: plank
+1:31 Example 2: I beam
+2:13 Example 3: T beam, parallel axis theorem
+2:51 Practice problem
+3:40 Recap
+
+PRACTICE PROBLEM ANSWER
+Centroid: 5 cm up. I = 136 cm⁴.
+
+Need centroids first? CENTROIDLINK
+
+Note: this is the area moment of inertia (for bending), not the mass moment of inertia (for spinning).
+
+Which topic are you stuck on? Tell me in the comments.
+
+#statics #engineering #mechanicalengineering
+
+TAGS
+area moment of inertia, moment of inertia, second moment of area, parallel axis theorem, moment of inertia of I beam, moment of inertia of T beam, bh3/12, strength of materials, statics, mechanical engineering, civil engineering
+
+SETTINGS
+Visibility: Private first, then Public once the checks pass
+Audience: No, it's not made for kids
+Category: Education
+Language: English
+Captions: upload inertia.srt
+Playlist: Statics
+
+PINNED COMMENT
+Did you get 136? If you got 40, you forgot to add area × distance squared.

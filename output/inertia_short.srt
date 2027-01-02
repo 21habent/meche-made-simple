@@ -1,0 +1,40 @@
+1
+00:00:00,300 --> 00:00:03,920
+Same ruler. One's lying flat, and one's on its edge.
+
+2
+00:00:03,920 --> 00:00:08,236
+How many times stiffer is the edge? Ten, thirty, or a hundred?
+
+3
+00:00:11,236 --> 00:00:12,687
+A hundred times.
+
+4
+00:00:12,987 --> 00:00:16,099
+Same plastic, same ruler. You only turned it.
+
+5
+00:00:16,099 --> 00:00:21,285
+The full lesson shows how to work this out for any beam. It's linked below.
+
+6
+00:00:21,585 --> 00:00:25,976
+Here's why. Stiffness goes with the width, times the height cubed.
+
+7
+00:00:25,976 --> 00:00:28,903
+On its edge, this ruler is ten times taller.
+
+8
+00:00:29,203 --> 00:00:33,521
+Ten cubed is a thousand. But it's also ten times narrower,
+
+9
+00:00:33,521 --> 00:00:36,499
+so divide by ten. That leaves a hundred.
+
+10
+00:00:36,799 --> 00:00:39,764
+So if you want a stiff beam, stand it up tall.
+

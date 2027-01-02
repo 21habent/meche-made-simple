@@ -5,7 +5,7 @@ from multiprocessing import Pool
 import numpy as np, soundfile as sf
 VOICE, SPEED, SR, LEAD = "am_michael", 1.0, 24000, .3
 LET = dict(A="ˈeɪ", B="bˈiː", C="sˈiː", D="dˈiː", E="ˈiː", F="ˈɛf",
-           G="dʒˈiː", H="ˈeɪtʃ", I="ˈaɪ", J="dʒˈeɪ", K="kˈeɪ", L="ˈɛl")
+           G="dʒˈiː", H="ˈeɪtʃ", I="ˈaɪ", J="dʒˈeɪ", K="kˈeɪ", L="ˈɛl", M="ˈɛm", T="tˈiː")
 K = None
 def init():
     global K
@@ -15,8 +15,8 @@ def init():
     K = Kokoro.from_session(ort.InferenceSession("models/kokoro-v1.0.onnx", o, providers=["CPUExecutionProvider"]), "models/voices-v1.0.bin")
 def phon(text):
     out = ""
-    for p in re.split(r"(\{[A-L]+\}[.,?]?)", text):
-        m = re.match(r"\{([A-L]+)\}([.,?]?)", p)
+    for p in re.split(r"(\{[A-MT]+\}[.,?]?)", text):
+        m = re.match(r"\{([A-MT]+)\}([.,?]?)", p)
         if m: out += " " + " ".join(LET[c] for c in m[1]) + m[2] + " "
         elif p.strip(" "):
             q = p.strip(); out += " " + (q if q in ",.?" else K.tokenizer.phonemize(q, "en-us")) + " "

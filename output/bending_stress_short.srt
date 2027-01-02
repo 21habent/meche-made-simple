@@ -1,0 +1,36 @@
+1
+00:00:00,300 --> 00:00:04,957
+This concrete beam is about to crack. Does it start at A, B, or C?
+
+2
+00:00:04,957 --> 00:00:06,721
+You've got three seconds.
+
+3
+00:00:09,721 --> 00:00:11,663
+It's C. Right at the bottom.
+
+4
+00:00:11,963 --> 00:00:16,144
+The full lesson shows how to work out the stress there. It's linked below.
+
+5
+00:00:16,444 --> 00:00:19,704
+Here's why. When a beam sags, the top gets squashed,
+
+6
+00:00:19,704 --> 00:00:21,585
+and the bottom gets stretched.
+
+7
+00:00:21,885 --> 00:00:24,053
+Concrete is strong when you squash it.
+
+8
+00:00:24,053 --> 00:00:27,133
+But it's roughly ten times weaker when you stretch it.
+
+9
+00:00:27,433 --> 00:00:30,441
+That's why builders put steel bars near the bottom.
+
